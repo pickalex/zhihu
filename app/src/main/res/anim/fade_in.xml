@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 淡入动画 - 从窗口背景开始，使用更长的 startOffset 让内容先准备好 -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shareInterpolator="false">
+    <!-- 先等待一小段时间让 Compose 渲染 -->
+    <alpha
+        android:interpolator="@android:anim/linear_interpolator"
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:startOffset="50"
+        android:duration="250" />
+</set>

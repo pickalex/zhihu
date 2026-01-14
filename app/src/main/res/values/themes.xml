@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat 主题是 AppCompatActivity 和 Per-App Language 的必要条件 -->
+    <style name="Theme.Zhihu" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <!-- 防止 Activity 重建时黑屏 -->
+        <item name="android:windowBackground">@android:color/white</item>
+        <!-- Activity 切换动画 -->
+        <item name="android:windowAnimationStyle">@style/WindowAnimationStyle</item>
+    </style>
+    
+    <!-- 窗口动画样式 - 淡入淡出效果 -->
+    <style name="WindowAnimationStyle">
+        <item name="android:activityOpenEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityOpenExitAnimation">@anim/fade_out</item>
+        <item name="android:activityCloseEnterAnimation">@anim/fade_in</item>
+        <item name="android:activityCloseExitAnimation">@anim/fade_out</item>
+    </style>
+</resources>

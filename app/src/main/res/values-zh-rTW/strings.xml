@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">知乎</string>
+    
+    <!-- 通用 -->
+    <string name="common_confirm">確定</string>
+    <string name="common_cancel">取消</string>
+    <string name="common_save">儲存</string>
+    <string name="common_back">返回</string>
+    <string name="common_more">更多</string>
+    <string name="common_share">分享</string>
+    <string name="common_delete">刪除</string>
+    <string name="common_edit">編輯</string>
+    <string name="common_add">新增</string>
+    <string name="common_search">搜尋</string>
+    <string name="common_loading">載入中...</string>
+    <string name="common_retry">重試</string>
+    
+    <!-- 底部导航 -->
+    <string name="nav_home">首頁</string>
+    <string name="nav_discover">發現</string>
+    <string name="nav_notification">通知</string>
+    <string name="nav_profile">我的</string>
+    
+    <!-- 首页 -->
+    <string name="home_following">關注</string>
+    <string name="home_recommend">推薦</string>
+    <string name="home_hot">熱榜</string>
+    <string name="home_search_hint">搜尋知乎內容</string>
+    
+    <!-- 发现 -->
+    <string name="discover_hot_topics">熱門專題</string>
+    <string name="discover_video">視頻</string>
+    <string name="discover_live">直播</string>
+    
+    <!-- 回答 -->
+    <string name="answer_agree">贊同</string>
+    <string name="answer_comment">評論</string>
+    <string name="answer_favorite">收藏</string>
+    <string name="answer_write">寫回答</string>
+    
+    <!-- 个人中心 -->
+    <string name="profile_followers">關注者</string>
+    <string name="profile_following">關注了</string>
+    <string name="profile_answers">回答</string>
+    <string name="profile_edit">編輯個人資料</string>
+    <string name="profile_creator_center">創作中心</string>
+    <string name="profile_browsing_history">瀏覽歷史</string>
+    <string name="profile_favorites">我的收藏</string>
+    <string name="profile_likes">我的贊同</string>
+    <string name="profile_offline">離線下載</string>
+    <string name="profile_bookshelf">我的書架</string>
+    <string name="profile_courses">我的課程</string>
+    <string name="profile_help">幫助與反饋</string>
+    
+    <!-- 设置 -->
+    <string name="settings_title">設定</string>
+    <string name="settings_account">帳號設定</string>
+    <string name="settings_privacy">隱私設定</string>
+    <string name="settings_notification">通知設定</string>
+    <string name="settings_language">語言</string>
+    <string name="settings_theme">主題</string>
+    <string name="settings_cache">清除快取</string>
+    <string name="settings_about">關於</string>
+    <string name="settings_logout">登出</string>
+    
+    <!-- 语言设置 -->
+    <string name="language_settings_title">語言設定</string>
+    <string name="language_system_default">跟隨系統</string>
+    <string name="language_zh_cn">簡體中文</string>
+    <string name="language_zh_tw">繁體中文</string>
+    <string name="language_en">English</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_change_hint">切換語言後需要重啟應用生效</string>
+    
+    <!-- 错误提示 -->
+    <string name="error_network">網路連線失敗，請檢查網路設定</string>
+    <string name="error_load_failed">載入失敗</string>
+    <string name="error_unknown">未知錯誤</string>
+    
+    <!-- 空状态 -->
+    <string name="empty_no_content">暫無內容</string>
+    <string name="empty_no_answers">還沒有回答</string>
+    <string name="empty_no_favorites">還沒有收藏</string>
+    <string name="empty_no_notifications">暫無通知</string>
+</resources>
